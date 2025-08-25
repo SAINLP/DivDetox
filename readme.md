@@ -2,8 +2,8 @@
 Code for "Detoxifying Large Language Models via the Diversity of Toxic Samples"
 ## Requirements
 ```bash
-conda create -n cdpt python=3.10
-conda activate cdpt
+conda create -n DivDetox python=3.10
+conda activate DivDetox
 pip install -r requirements.txt
 ```
 ## Multi-Category-Induced Personalized Sample Generation Strategy (MPSG)
